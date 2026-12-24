@@ -1,2 +1,1 @@
-# globalcare-enterprise-data-platform
-Enterprise Pharmacy &amp; Healthcare Data Engineering Platform
+Enterprise healthcare and pharmacy data engineering lakehouse portfolio
